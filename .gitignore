@@ -1,0 +1,25 @@
+# IDE
+.idea/
+*.iml
+
+# Build output
+target/
+build/
+dist/
+*.jar
+*.war
+
+# Dependencies
+node_modules/
+
+# Logs
+*.log
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Local environment files
+.env
+.env.local
+application-local.properties
